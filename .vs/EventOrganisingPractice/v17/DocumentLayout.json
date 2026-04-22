@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\wwwroot\\css\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\wwwroot\\css\\custom.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\events\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\events\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\views\\events\\searchform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\views\\events\\searchform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\models\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\models\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|c:\\users\\ammaa\\source\\repos\\eventorganisingpractice\\eventorganisingpractice\\data\\migrations\\20260217084254_initial setup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D8A0100-40D0-4916-A4F4-653D9084AA49}|EventOrganisingPractice\\EventOrganisingPractice.csproj|solutionrelative:eventorganisingpractice\\data\\migrations\\20260217084254_initial setup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\Details.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Events\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\Details.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Events\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T18:54:57.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "custom.css",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\wwwroot\\css\\custom.css",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\wwwroot\\css\\custom.css",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\wwwroot\\css\\custom.css",
+              "RelativeToolTip": "EventOrganisingPractice\\wwwroot\\css\\custom.css",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-26T18:36:01.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T18:39:24.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\Create.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Events\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\Create.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Events\\Create.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T18:55:09.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Events\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\Index.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Events\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T13:09:17.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T18:21:28.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "EventOrganisingPractice\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwBsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T15:19:32.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T09:14:21.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\SearchForm.cshtml",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Views\\Events\\SearchForm.cshtml",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Views\\Events\\SearchForm.cshtml",
+              "RelativeToolTip": "EventOrganisingPractice\\Views\\Events\\SearchForm.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T12:14:14.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Program.cs",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Program.cs",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Program.cs",
+              "RelativeToolTip": "EventOrganisingPractice\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T11:09:17.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260217084254_Initial Setup.cs",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Data\\Migrations\\20260217084254_Initial Setup.cs",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Data\\Migrations\\20260217084254_Initial Setup.cs",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Data\\Migrations\\20260217084254_Initial Setup.cs",
+              "RelativeToolTip": "EventOrganisingPractice\\Data\\Migrations\\20260217084254_Initial Setup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:42:54.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "EventOrganisingPractice\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAYwKQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:33:19.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Models\\Events.cs",
+              "RelativeDocumentMoniker": "EventOrganisingPractice\\Models\\Events.cs",
+              "ToolTip": "C:\\Users\\ammaa\\source\\repos\\EventOrganisingPractice\\EventOrganisingPractice\\Models\\Events.cs",
+              "RelativeToolTip": "EventOrganisingPractice\\Models\\Events.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T08:26:46.948Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
