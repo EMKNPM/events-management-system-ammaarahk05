@@ -1,0 +1,94 @@
+﻿/* GENERAL BACKGROUND */
+body {
+    background-color: #f5efe6;
+    color: #4a4036;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #d8cbb5;
+}
+
+    .navbar .nav-link {
+        color: #4a4036 !important;
+        font-weight: 500;
+    }
+
+        .navbar .nav-link:hover {
+            color: #a68a64 !important;
+        }
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+    font-weight: 600;
+}
+
+/* CARDS */
+.custom-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+/* TABLES */
+.table {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+    .table thead {
+        background-color: #d8cbb5;
+        color: #4a4036;
+    }
+
+    .table th {
+        font-weight: 600;
+    }
+
+    .table td {
+        vertical-align: middle;
+    }
+
+/* BUTTONS */
+.btn-primary {
+    background-color: #a68a64;
+    border-color: #a68a64;
+}
+
+    .btn-primary:hover {
+        background-color: #8f7553;
+        border-color: #8f7553;
+    }
+
+.btn-danger {
+    border-radius: 8px;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.custom-card {
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff;
+    transition: all 0.2s ease;
+}
+
+    .custom-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+
+.demo-card-title {
+    font-weight: 600;
+    color: #a68a64;
+}
+

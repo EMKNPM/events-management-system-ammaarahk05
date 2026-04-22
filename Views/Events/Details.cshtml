@@ -1,0 +1,23 @@
+﻿@model EventOrganisingPractice.Models.Events
+
+@{
+    ViewData["Title"] = "Event Details";
+}
+
+<div class="custom-card">
+    <h2 class="mb-3">@Model.Title</h2>
+    <hr />
+
+    <p><strong>Type:</strong> @Model.Type</p>
+    <p><strong>Date:</strong> @Model.Date.ToString("dd MMM yyyy")</p>
+
+    <div class="mt-3">
+        <strong>Description:</strong>
+        <p class="text-muted mt-2">@Model.Description</p>
+    </div>
+
+    <div class="mt-4">
+        <a asp-action="Edit" asp-route-id="@Model.id" class="btn btn-outline-secondary">Edit</a>
+        <a asp-action="Index" class="btn btn-primary">Back to Events</a>
+    </div>
+</div>
